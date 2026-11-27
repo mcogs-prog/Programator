@@ -1,0 +1,20 @@
+﻿<Window x:Class="Programator.PlayerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="PROGRAMATOR 2.1.0 — Tryb Gracza"
+        Width="860" Height="640" MinWidth="640" MinHeight="480"
+        WindowStartupLocation="CenterScreen"
+        Background="#020617"
+        Icon="Assets/app.ico"
+        PreviewKeyDown="Window_PreviewKeyDown"
+        PreviewKeyUp="Window_PreviewKeyUp"
+        Closed="Window_Closed">
+    <Grid>
+        <Viewbox Stretch="Uniform" Margin="8">
+            <Canvas x:Name="GameCanvas" Width="800" Height="560" ClipToBounds="True" Background="#0F172A"
+                    Cursor="Hand"
+                    MouseLeftButtonDown="GameCanvas_MouseLeftButtonDown"
+                    MouseMove="GameCanvas_MouseMove"/>
+        </Viewbox>
+    </Grid>
+</Window>

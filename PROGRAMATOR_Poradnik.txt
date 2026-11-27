@@ -1,0 +1,164 @@
+﻿================================================================================
+PROGRAMATOR 3.0.0 — PORADNIK UCZNIA I NAUCZYCIELA
+made in OGŚ 2026  |  Windows 11 (.NET 8 WPF)
+================================================================================
+
+1. O PROGRAMIE
+--------------------------------------------------------------------------------
+PROGRAMATOR 3.0.0 to środowisko programistyczne (IDE) i edukacyjny język
+programowania zaprojektowany specjalnie dla uczniów klas 4–8 szkoły podstawowej.
+Działa w 100% offline na systemie Windows 11 i nie wymaga dostępu do internetu.
+
+Program łączy trzy sprawdzone koncepcje dydaktyczne:
+  * Łatwość Scratcha  – wbudowane pojęcia sceny, duszków, dźwięków, zdarzeń
+                        kolizji oraz paleta kolorowych klocków wstawiających kod.
+  * Prostota Pythona  – czytelna składnia oparta na wcięciach, bez średników
+                        i klamr, z możliwością przełączania słów kluczowych PL ↔ EN.
+  * Dyscyplina C      – wyraźny cykl życia programu (start, klatka 60 FPS),
+                        opcjonalny Tryb Ścisły z kontrolą typów oraz podgląd
+                        pamięci na żywo.
+
+2. ZASADY PRACY W ŚRODOWISKU (IDE)
+--------------------------------------------------------------------------------
+Okno programu składa się z trzech głównych obszarów:
+  [LEWA STRONA]   Paleta klocków (widoczna na Poziomie 1) – kliknięcie klocka
+                  wstawia gotowy fragment kodu w miejscu kursora.
+  [ŚRODEK]        Edytor kodu z numeracją linii oraz Konsola i Asystent Błędów
+                  wyświetlający czytelne podpowiedzi po polsku.
+  [PRAWA STRONA]  Scena gry (800×560, 60 FPS), przyciski testowe oraz Podgląd
+                  Pamięci na Żywo (zmienne, listy, współrzędne duszków i myszy).
+
+Trzy poziomy zaawansowania (wybierane na górnym pasku):
+  1. Poziom 1: Bloki + Kod (klasy 4–5)
+     Widoczna paleta klocków. Uczeń klika klocki i od razu widzi kod tekstowy.
+  2. Poziom 2: Kod Python (klasy 6–7)
+     Pełna szerokość edytora, praca z listami, pętlami, fiszkami i myszą.
+  3. Poziom 3: Tryb Ścisły C (klasa 8)
+     Kompilator wymaga jawnego podawania typów zmiennych (liczba, ułamek,
+     tekst, logiczna, lista) i zgłasza błędy przy próbie przypisania złego typu.
+
+Skróty i przyciski na górnym pasku:
+  * ▶ URUCHOM (F5) – kompiluje i uruchamia grę (F5 działa z dowolnego miejsca).
+  * ■ STOP         – zatrzymuje działanie gry.
+  * Lista gier     – 10 gotowych gier edukacyjnych (matematyka, angielski,
+                     historia, ortografia, geografia, przyroda, zręcznościowe).
+  * Nowy / Otwórz / Zapisz – praca z plikami projektów (*.prog).
+  * 📚 Fiszki      – wczytanie własnego pliku fiszek (.txt lub .csv).
+  * PL / EN        – natychmiastowe tłumaczenie słów kluczowych w kodzie.
+  * 🌙 / ☀         – przełącznik motywu Ciemny / Jasny.
+  * 📖 Poradnik    – otwiera ten plik pomocy.
+
+3. NASZ NOWY JĘZYK — JĘZYK PYC — SKŁADNIA W ŚRODOWISKU PROGRAMATOR 3.0
+--------------------------------------------------------------------------------
+A. STRUKTURA PROGRAMU
+   Każdy program składa się z sekcji zakończonych dwukropkiem ':' i wcięciem
+   (4 spacje):
+
+   scena Gra (800, 560):          # definicja planszy i zmiennych globalnych
+       tło = "niebo"              # dostępne: "niebo", "kosmos", "łąka" lub #HEX
+       punkty: liczba = 0
+
+   duszek Gracz:                  # definicja obiektu na scenie
+       obraz = "gracz"            # koszyk, rakieta, gwiazda, planeta, gracz,
+                                  # pilka, liczba, karta (przycisk z tekstem)
+       x = 400
+       y = 280
+       rozmiar = 56               # lub szerokość / wysokość (dla kart)
+       prędkość = 7
+
+   funkcja nazwa():               # własna funkcja wielokrotnego użytku
+       ...
+
+   start:                         # uruchamiane raz na początku gry
+       zagraj("start.wav")
+
+   klatka:                        # uruchamiane 60 razy na sekundę
+       ...
+
+   gdy Gracz dotknie Gwiazda:     # zdarzenie kolizji dwóch duszków
+       ...
+
+   gdy kliknięto Karta1:          # zdarzenie kliknięcia myszą w duszka
+       ...
+
+B. TYPY DANYCH (wymagane w Trybie Ścisłym)
+   * liczba   (int)    – liczby całkowite, np. punkty: liczba = 0
+   * ułamek   (float)  – liczby zmiennoprzecinkowe, np. prędkość: ułamek = 3.5
+   * tekst    (string) – napisy w cudzysłowie, np. imię: tekst = "Jan"
+   * logiczna (bool)   – prawda / fałsz
+   * lista    (list)   – tablice elementów, np. słowa: lista = ["A", "B", "C"]
+
+C. INSTRUKCJE WARUNKOWE I PĘTLE
+   jeśli warunek:
+       ...
+   inaczej:
+       ...
+
+   powtarzaj 5 razy:
+       ...
+
+   dla każdego element w MojaLista:
+       wypisz(element)
+
+   Operatory: +, -, *, /, %, ==, !=, <, >, <=, >=, oraz, lub, nie
+
+D. OPERACJE NA LISTACH (TABLICACH)
+   * Tworzenie:          owoce = ["jabłko", "gruszka", "śliwka"]
+   * Odczyt / zapis:     x = owoce[0]   |   owoce[1] = "banan"
+   * Dodawanie:          dodaj(owoce, "wiśnia")
+   * Usuwanie:           usuń(owoce, 0)
+   * Długość listy:      długość(owoce)
+   * Losowy element:     losuj_z(owoce)
+   * Czyszczenie:        wyczyść(owoce)
+
+E. WŁASNE FISZKI EDUKACYJNE (.txt / .csv)
+   Wystarczy utworzyć zwykły plik tekstowy w Notatniku w formacie:
+       Pytanie;Odpowiedź
+   Przykład:
+       SŁOŃCE;SUN
+       Bitwa pod Grunwaldem;1410
+
+   W kodzie gry:
+       wczytaj_fiszki("angielski.txt")
+       Quiz.pytania = fiszki_pytania()
+       Quiz.odpowiedzi = fiszki_odpowiedzi()
+       ile = liczba_fiszek()
+
+   Gotowe zestawy znajdują się w folderze Fiszki\ obok programu.
+
+F. STEROWANIE, GRAFIKA I DŹWIĘK
+   * Klawiatura:  klawisz_wciśnięty(LEWO / PRAWO / GÓRA / DÓŁ / SPACJA)
+                  (działają również klawisze W, A, S, D)
+   * Mysz:        zdarzenie "gdy kliknięto Duszek:" oraz zmienne mysz_x, mysz_y
+   * Tekst:       rysuj_tekst("Wynik: " + Gra.punkty, 20, 20, rozmiar=24, kolor="#FFFFFF")
+   * Losowanie:   losuj(1, 10)
+   * Dźwięki:     zagraj("sukces.wav"), zagraj("błąd.wav"), zagraj("moneta.wav"),
+                  zagraj("klik.wav"), zagraj("start.wav")
+   * Konsola:     wypisz("Komunikat testowy")
+
+4. LISTA 10 WBUDOWANYCH GIER EDUKACYJNYCH
+--------------------------------------------------------------------------------
+  1. Fiszki: Angielski (Klik)            – listy, fiszki, kliknięcia myszą
+  2. Matematyczny Deszcz                 – tabliczka mnożenia, ruch, kolizje
+  3. Łowca Gwiazd (Mysz + Klawiatura)    – idealna na pierwszą lekcję (kl. 4)
+  4. Historia Polski: Daty (Fiszki)      – nauka dat z pliku historia.txt
+  5. Tabliczka Mnożenia (Klik)           – szybki quiz z serią poprawnych odp.
+  6. Ortografia: Ó czy U?                – listy wyrazów i kart wyboru
+  7. Stolice Europy (Geografia)          – quiz geograficzny z 10 państwami
+  8. Parzyste czy Nieparzyste? (Modulo)  – nauka operatora reszty z dzielenia %
+  9. Kosmiczny Lot: Angielski            – sterowanie rakietą między planetami
+ 10. Prawda czy Fałsz: Przyroda          – ocena faktów przyrodniczych
+
+Powodzenia w tworzeniu własnych gier!
+OGŚ 2026
+
+5. ZABEZPIECZENIA (ANTYWIRUS / HAKER / INTEGRALNOŚĆ)
+--------------------------------------------------------------------------------
+  * Blokada path traversal ('..') – skrypty i fiszki mogą odwoływać się
+    wyłącznie do plików w dozwolonych folderach projektu / aplikacji.
+  * Weryfikacja nagłówków binarnych grafik (PNG, JPG, BMP, GIF) i limitów
+    rozmiaru plików (skrypty max 2 MB, fiszki max 1 MB, grafiki max 8 MB).
+  * Ograniczenie kroków na klatkę (ochrona przed zawieszeniem przez pętle).
+  * Sumy kontrolne SHA-256 wyświetlane przy wczytywaniu projektów.
+  * Własne grafiki PNG/JPG: możesz ustawić np. obraz = "bohater.png" lub
+    tło = "plansza.png" w katalogu projektu lub folderze Assets.

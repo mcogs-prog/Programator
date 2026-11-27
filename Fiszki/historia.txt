@@ -1,0 +1,9 @@
+﻿# Fiszki: Historia Polski (format: Wydarzenie;Rok)
+Chrzest Polski;966
+Koronacja Chrobrego;1025
+Bitwa pod Grunwaldem;1410
+Unia lubelska;1569
+Odsiecz wiedeńska;1683
+Konstytucja 3 maja;1791
+Niepodległość Polski;1918
+Polska w UE;2004

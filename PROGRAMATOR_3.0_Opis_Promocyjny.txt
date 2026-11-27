@@ -1,0 +1,26 @@
+﻿================================================================================
+PROGRAMATOR 3.0.0 z językiem PYC 3.0 — OPIS PROMOCYJNY
+made in OGŚ 2026  |  Windows 11 (.NET 8 WPF)
+================================================================================
+
+PROGRAMATOR 3.0.0 to polskie, działające w 100% offline środowisko do nauki
+programowania dla uczniów klas 4–8 szkoły podstawowej, oparte na autorskim
+języku PYC 3.0 (łatwy jak Scratch, prosty jak Python, konkretny jak C).
+
+CO WYRÓŻNIA PROGRAMATOR 3.0.0 + JĘZYK PYC 3.0?
+* 3 poziomy zaawansowania w jednym oknie:
+  - Poziom 1 (klasy 4–5): kolorowe klocki wstawiające gotowy kod PYC.
+  - Poziom 2 (klasy 6–7): pełny edytor tekstowy, listy, pętle, fiszki i mysz.
+  - Poziom 3 (klasa 8): Tryb Ścisły z kontrolą typów i debuggerem pamięci.
+* Dwujęzyczność PL ↔ EN jednym kliknięciem (płynne przejście do standardów IT).
+* 15 gotowych gier edukacyjnych i labiryntowych (matematyka, angielski,
+  historia, ortografia, geografia, przyroda, 5 labiryntów z portalami i duchami).
+* Wbudowany Edytor Fiszek – tworzenie własnych quizów w 2 minuty.
+* Tryb Gracza (czyste okno Windows), Eksport EXE (samodzielna gra Windows)
+  oraz NOWOŚĆ: Eksport HTML (jeden plik uruchamiany w przeglądarce i na telefonie).
+* Własne grafiki PNG/JPG dla duszków i tła oraz wbudowany moduł bezpieczeństwa
+  SecurityGuard (ochrona przed manipulacją ścieżkami, weryfikacja nagłówków
+  plików, limity rozmiaru i sumy kontrolne SHA-256).
+
+Idealny do szkolnych pracowni informatycznych, kółek programistycznych
+oraz domowej nauki przez tworzenie własnych gier!
